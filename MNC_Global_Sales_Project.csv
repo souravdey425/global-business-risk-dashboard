@@ -1,0 +1,301 @@
+Order ID,Order Date,Region,Category,Segment,Ship Mode,Sales,Profit,Discount,Quantity
+ORD-1000,2023-10-17,East,Office Supplies,Home Office,First Class,267.1,-20.71,0.2,3
+ORD-1001,2022-03-31,West,Office Supplies,Home Office,Standard Class,1201.46,-222.39,0.0,4
+ORD-1002,2023-07-29,Central,Technology,Consumer,First Class,437.73,-39.3,0.3,10
+ORD-1003,2023-03-09,East,Technology,Corporate,Standard Class,713.49,-65.89,0.1,6
+ORD-1004,2023-01-03,East,Furniture,Consumer,First Class,1702.61,346.59,0.2,8
+ORD-1005,2022-10-28,East,Office Supplies,Consumer,Second Class,1667.34,147.85,0.2,2
+ORD-1006,2022-03-23,Central,Technology,Corporate,Second Class,1717.87,-17.07,0.0,8
+ORD-1007,2022-08-03,West,Technology,Corporate,Second Class,1356.84,141.88,0.0,3
+ORD-1008,2022-10-04,West,Technology,Corporate,Second Class,1979.57,281.71,0.1,1
+ORD-1009,2022-10-02,South,Office Supplies,Corporate,Standard Class,179.07,-16.78,0.2,8
+ORD-1010,2022-09-29,South,Furniture,Consumer,Standard Class,322.28,55.92,0.2,7
+ORD-1011,2023-06-06,West,Office Supplies,Corporate,First Class,1012.36,233.4,0.0,3
+ORD-1012,2022-03-07,East,Office Supplies,Home Office,Standard Class,800.3,51.67,0.3,9
+ORD-1013,2023-11-30,East,Furniture,Corporate,Standard Class,1775.34,327.19,0.2,6
+ORD-1014,2023-04-10,East,Office Supplies,Corporate,First Class,56.33,16.11,0.2,3
+ORD-1015,2023-06-04,East,Office Supplies,Corporate,Second Class,1237.49,-16.14,0.1,3
+ORD-1016,2022-01-20,West,Technology,Consumer,First Class,268.14,64.18,0.2,5
+ORD-1017,2022-03-22,West,Technology,Home Office,Second Class,217.02,45.14,0.3,9
+ORD-1018,2023-07-17,West,Office Supplies,Corporate,Second Class,372.0,104.97,0.3,9
+ORD-1019,2023-11-19,East,Technology,Consumer,Standard Class,1317.26,329.06,0.3,8
+ORD-1020,2022-12-13,East,Office Supplies,Home Office,Standard Class,91.02,8.58,0.1,1
+ORD-1021,2022-08-23,West,Furniture,Home Office,Second Class,181.43,41.7,0.0,2
+ORD-1022,2022-08-08,South,Technology,Consumer,Standard Class,1101.51,-86.47,0.3,8
+ORD-1023,2023-11-06,East,Technology,Corporate,First Class,890.55,4.94,0.3,1
+ORD-1024,2022-12-14,South,Technology,Corporate,Standard Class,1611.16,-121.92,0.0,4
+ORD-1025,2022-10-13,East,Technology,Home Office,First Class,952.12,20.53,0.0,9
+ORD-1026,2024-05-06,West,Furniture,Corporate,Second Class,78.78,20.73,0.0,4
+ORD-1027,2022-08-07,South,Furniture,Corporate,Second Class,1736.07,-204.3,0.0,1
+ORD-1028,2023-03-10,West,Technology,Home Office,First Class,1408.35,-172.67,0.3,5
+ORD-1029,2023-07-10,South,Office Supplies,Home Office,Standard Class,168.87,-28.95,0.2,10
+ORD-1030,2022-02-28,East,Office Supplies,Consumer,Second Class,1923.52,434.08,0.0,2
+ORD-1031,2022-05-03,East,Furniture,Home Office,First Class,1886.11,168.73,0.1,1
+ORD-1032,2023-08-02,West,Furniture,Corporate,Standard Class,1069.43,-104.67,0.2,6
+ORD-1033,2023-11-19,East,Furniture,Home Office,First Class,1308.73,-54.85,0.3,2
+ORD-1034,2022-04-13,Central,Technology,Consumer,Second Class,192.86,10.21,0.1,3
+ORD-1035,2022-10-19,East,Office Supplies,Home Office,Second Class,357.61,37.85,0.2,9
+ORD-1036,2023-11-11,West,Furniture,Corporate,First Class,251.99,-17.08,0.1,2
+ORD-1037,2022-08-04,South,Furniture,Consumer,Standard Class,1449.34,208.34,0.1,5
+ORD-1038,2023-10-12,West,Office Supplies,Corporate,Standard Class,875.97,-155.88,0.2,6
+ORD-1039,2024-01-30,East,Office Supplies,Consumer,First Class,911.58,73.34,0.3,2
+ORD-1040,2022-02-06,Central,Furniture,Consumer,Second Class,1677.46,24.98,0.1,1
+ORD-1041,2022-08-04,South,Office Supplies,Home Office,Standard Class,1380.03,-31.96,0.0,9
+ORD-1042,2022-08-31,West,Office Supplies,Corporate,Second Class,1735.98,417.86,0.1,1
+ORD-1043,2024-04-01,South,Technology,Corporate,Standard Class,1356.32,-90.33,0.1,2
+ORD-1044,2022-07-24,West,Technology,Home Office,Standard Class,1642.34,-41.34,0.3,4
+ORD-1045,2023-02-13,Central,Office Supplies,Home Office,Second Class,690.11,195.61,0.0,5
+ORD-1046,2023-11-27,Central,Technology,Home Office,Second Class,1963.24,529.33,0.2,2
+ORD-1047,2022-02-09,South,Office Supplies,Home Office,Standard Class,261.38,-7.1,0.3,6
+ORD-1048,2023-01-30,East,Office Supplies,Home Office,First Class,1804.03,-131.04,0.1,7
+ORD-1049,2024-01-07,Central,Office Supplies,Corporate,First Class,1883.51,-33.69,0.1,2
+ORD-1050,2024-05-18,Central,Furniture,Home Office,Second Class,293.02,15.69,0.2,7
+ORD-1051,2023-07-22,West,Office Supplies,Home Office,Second Class,298.21,39.5,0.3,7
+ORD-1052,2023-02-20,South,Office Supplies,Home Office,First Class,1118.48,-53.76,0.0,4
+ORD-1053,2022-11-26,South,Office Supplies,Consumer,First Class,956.73,131.85,0.3,9
+ORD-1054,2022-03-28,Central,Technology,Consumer,Standard Class,603.38,-92.5,0.2,4
+ORD-1055,2022-01-26,South,Furniture,Home Office,First Class,140.12,14.8,0.3,2
+ORD-1056,2022-07-19,West,Office Supplies,Home Office,Standard Class,1450.77,68.46,0.3,4
+ORD-1057,2024-02-08,West,Office Supplies,Home Office,Second Class,1727.86,326.93,0.0,4
+ORD-1058,2022-02-21,Central,Furniture,Home Office,First Class,1136.94,32.1,0.0,8
+ORD-1059,2023-06-01,South,Furniture,Consumer,First Class,882.14,219.3,0.3,8
+ORD-1060,2022-10-11,South,Technology,Home Office,Second Class,1543.34,174.97,0.3,5
+ORD-1061,2022-08-29,West,Technology,Consumer,Second Class,579.84,142.94,0.2,2
+ORD-1062,2023-12-12,Central,Office Supplies,Corporate,Second Class,347.97,-58.42,0.1,7
+ORD-1063,2022-03-05,East,Office Supplies,Corporate,Second Class,453.33,-2.39,0.3,10
+ORD-1064,2022-01-07,West,Furniture,Consumer,Second Class,1888.35,333.74,0.2,7
+ORD-1065,2023-03-23,West,Furniture,Consumer,First Class,997.0,-31.84,0.3,7
+ORD-1066,2023-07-01,East,Office Supplies,Corporate,Standard Class,102.58,9.84,0.3,1
+ORD-1067,2024-06-06,West,Furniture,Corporate,Second Class,950.31,-66.45,0.0,6
+ORD-1068,2024-02-19,Central,Technology,Corporate,Standard Class,1765.3,310.7,0.2,7
+ORD-1069,2024-02-07,East,Technology,Consumer,Standard Class,1101.87,-96.84,0.2,2
+ORD-1070,2024-05-09,East,Office Supplies,Consumer,Second Class,89.74,-7.24,0.1,8
+ORD-1071,2023-12-18,East,Technology,Corporate,Standard Class,549.68,-63.82,0.2,10
+ORD-1072,2023-08-16,South,Office Supplies,Consumer,Standard Class,100.07,8.8,0.2,7
+ORD-1073,2023-08-30,East,Office Supplies,Consumer,Second Class,1396.7,-208.18,0.1,5
+ORD-1074,2023-06-30,East,Furniture,Corporate,Standard Class,885.34,-146.54,0.2,6
+ORD-1075,2023-03-20,West,Office Supplies,Home Office,First Class,1923.54,295.56,0.3,7
+ORD-1076,2022-10-04,Central,Furniture,Consumer,Standard Class,1251.03,40.58,0.3,10
+ORD-1077,2022-10-13,South,Furniture,Consumer,Second Class,1769.18,310.03,0.1,10
+ORD-1078,2024-05-21,Central,Furniture,Home Office,First Class,683.78,-64.23,0.3,5
+ORD-1079,2022-10-10,South,Office Supplies,Consumer,First Class,1133.79,-178.22,0.1,7
+ORD-1080,2023-05-03,East,Furniture,Consumer,Second Class,1309.51,31.54,0.3,1
+ORD-1081,2023-12-10,Central,Furniture,Home Office,First Class,524.45,19.21,0.2,9
+ORD-1082,2022-12-05,West,Technology,Home Office,Standard Class,736.03,-47.5,0.3,5
+ORD-1083,2022-11-20,Central,Office Supplies,Home Office,First Class,283.13,-29.51,0.1,8
+ORD-1084,2023-09-04,West,Furniture,Consumer,Second Class,601.85,130.19,0.0,5
+ORD-1085,2022-01-15,Central,Office Supplies,Consumer,First Class,1430.64,-89.91,0.1,1
+ORD-1086,2024-06-08,Central,Furniture,Corporate,Second Class,1517.94,358.78,0.0,10
+ORD-1087,2022-12-15,East,Technology,Corporate,Second Class,409.51,-30.21,0.0,8
+ORD-1088,2022-03-17,Central,Technology,Consumer,Standard Class,1175.19,-145.88,0.0,10
+ORD-1089,2023-07-26,South,Furniture,Corporate,First Class,1540.66,289.41,0.1,7
+ORD-1090,2023-03-16,West,Office Supplies,Consumer,Second Class,645.49,67.66,0.0,2
+ORD-1091,2023-11-08,West,Technology,Corporate,Second Class,208.32,-23.56,0.1,2
+ORD-1092,2023-12-07,Central,Office Supplies,Corporate,Standard Class,1207.93,-221.87,0.2,5
+ORD-1093,2023-12-05,West,Furniture,Consumer,First Class,505.18,97.96,0.2,10
+ORD-1094,2022-08-19,East,Technology,Corporate,First Class,1312.89,280.06,0.2,2
+ORD-1095,2024-02-06,Central,Office Supplies,Corporate,Second Class,1657.27,32.44,0.2,8
+ORD-1096,2023-05-28,South,Office Supplies,Corporate,First Class,1102.96,-176.23,0.3,1
+ORD-1097,2022-09-14,East,Office Supplies,Corporate,First Class,100.44,28.22,0.1,10
+ORD-1098,2022-02-11,Central,Technology,Home Office,Second Class,1538.06,54.22,0.1,8
+ORD-1099,2023-10-13,Central,Furniture,Home Office,Standard Class,1637.78,57.33,0.0,7
+ORD-1100,2024-05-28,South,Office Supplies,Consumer,Second Class,363.61,53.39,0.3,5
+ORD-1101,2022-04-01,East,Office Supplies,Home Office,Second Class,663.31,-94.22,0.2,7
+ORD-1102,2023-02-28,South,Technology,Consumer,Second Class,155.7,17.33,0.2,8
+ORD-1103,2023-07-17,East,Technology,Home Office,First Class,305.48,5.82,0.2,8
+ORD-1104,2024-03-29,South,Technology,Consumer,Standard Class,516.63,-23.05,0.1,1
+ORD-1105,2023-04-18,Central,Furniture,Corporate,Second Class,1896.77,93.3,0.1,5
+ORD-1106,2022-09-07,West,Technology,Corporate,Second Class,940.73,-7.72,0.1,10
+ORD-1107,2022-12-15,Central,Office Supplies,Home Office,First Class,1871.78,393.59,0.2,5
+ORD-1108,2023-05-17,Central,Office Supplies,Home Office,Second Class,1737.26,120.38,0.3,6
+ORD-1109,2023-04-12,South,Technology,Corporate,Standard Class,1869.06,542.75,0.1,4
+ORD-1110,2022-11-22,South,Technology,Consumer,First Class,1502.18,-10.46,0.3,3
+ORD-1111,2023-08-28,East,Office Supplies,Corporate,Standard Class,697.39,165.35,0.0,8
+ORD-1112,2024-01-10,Central,Office Supplies,Home Office,Second Class,331.1,-53.83,0.1,5
+ORD-1113,2023-10-28,South,Furniture,Home Office,First Class,206.61,46.73,0.2,9
+ORD-1114,2024-02-17,Central,Technology,Home Office,Standard Class,1001.5,108.89,0.0,4
+ORD-1115,2023-03-21,East,Technology,Corporate,Standard Class,1957.76,42.76,0.0,5
+ORD-1116,2022-10-28,South,Office Supplies,Home Office,Standard Class,749.0,-95.28,0.3,9
+ORD-1117,2022-06-24,South,Office Supplies,Consumer,Standard Class,391.39,43.0,0.3,4
+ORD-1118,2023-04-18,South,Furniture,Home Office,First Class,1293.91,-93.6,0.3,1
+ORD-1119,2022-06-11,South,Office Supplies,Corporate,Second Class,194.03,57.01,0.2,5
+ORD-1120,2024-05-15,West,Furniture,Home Office,Second Class,639.14,144.87,0.3,2
+ORD-1121,2023-08-12,Central,Technology,Home Office,First Class,626.95,-118.51,0.2,7
+ORD-1122,2024-03-07,Central,Technology,Home Office,Second Class,1502.1,383.5,0.0,8
+ORD-1123,2022-08-13,East,Office Supplies,Home Office,Standard Class,1291.4,179.35,0.2,3
+ORD-1124,2022-11-13,East,Furniture,Corporate,First Class,1587.79,142.56,0.0,3
+ORD-1125,2023-03-02,Central,Technology,Corporate,Second Class,392.5,75.85,0.1,6
+ORD-1126,2024-04-05,East,Technology,Consumer,First Class,625.53,126.43,0.2,8
+ORD-1127,2024-01-12,Central,Technology,Corporate,Standard Class,1365.09,387.19,0.3,9
+ORD-1128,2022-09-28,South,Office Supplies,Corporate,Standard Class,1096.32,-17.22,0.3,5
+ORD-1129,2023-11-23,Central,Office Supplies,Consumer,First Class,505.95,55.54,0.0,9
+ORD-1130,2022-03-06,South,Technology,Consumer,Standard Class,1289.04,328.31,0.3,5
+ORD-1131,2022-02-08,West,Furniture,Corporate,Second Class,643.51,-91.34,0.3,4
+ORD-1132,2023-11-18,South,Office Supplies,Consumer,Second Class,1901.29,178.09,0.3,3
+ORD-1133,2023-09-23,West,Furniture,Corporate,Standard Class,845.83,-155.33,0.2,6
+ORD-1134,2024-05-25,East,Furniture,Corporate,Standard Class,757.24,54.7,0.2,6
+ORD-1135,2022-05-06,East,Technology,Corporate,Standard Class,1900.57,-293.0,0.3,4
+ORD-1136,2022-05-09,West,Office Supplies,Consumer,Standard Class,1584.61,-262.56,0.1,9
+ORD-1137,2022-12-03,West,Office Supplies,Corporate,Standard Class,1560.02,-95.73,0.0,3
+ORD-1138,2022-04-23,West,Office Supplies,Corporate,Standard Class,1339.06,-179.57,0.0,6
+ORD-1139,2022-06-28,East,Office Supplies,Consumer,Second Class,567.47,96.96,0.1,9
+ORD-1140,2023-04-05,East,Office Supplies,Home Office,First Class,1567.13,40.75,0.0,4
+ORD-1141,2022-11-05,South,Furniture,Home Office,Standard Class,943.18,-159.95,0.0,8
+ORD-1142,2023-05-18,Central,Office Supplies,Consumer,Standard Class,1439.18,-234.95,0.3,2
+ORD-1143,2022-05-10,Central,Furniture,Home Office,First Class,586.28,-5.6,0.2,10
+ORD-1144,2023-03-17,West,Furniture,Corporate,Standard Class,243.4,55.1,0.0,9
+ORD-1145,2023-02-28,Central,Furniture,Corporate,First Class,710.92,-0.45,0.3,2
+ORD-1146,2022-09-19,East,Technology,Consumer,Standard Class,779.89,111.84,0.1,8
+ORD-1147,2023-03-19,East,Office Supplies,Home Office,First Class,238.3,49.06,0.2,9
+ORD-1148,2022-12-04,East,Furniture,Home Office,Second Class,1356.53,-31.47,0.3,7
+ORD-1149,2022-12-27,West,Technology,Corporate,First Class,252.02,-30.91,0.1,8
+ORD-1150,2023-01-12,East,Office Supplies,Home Office,First Class,274.03,23.85,0.2,7
+ORD-1151,2022-10-01,Central,Furniture,Consumer,Standard Class,106.46,16.11,0.2,5
+ORD-1152,2024-06-09,East,Office Supplies,Home Office,Standard Class,329.34,-54.41,0.3,1
+ORD-1153,2023-01-21,Central,Office Supplies,Home Office,Standard Class,868.67,-105.37,0.2,5
+ORD-1154,2022-02-23,South,Office Supplies,Corporate,Second Class,353.38,48.41,0.0,5
+ORD-1155,2023-09-14,East,Furniture,Corporate,Standard Class,911.99,-84.1,0.2,9
+ORD-1156,2022-10-18,East,Technology,Corporate,First Class,1372.52,87.11,0.3,5
+ORD-1157,2022-02-26,Central,Furniture,Corporate,Standard Class,64.99,17.72,0.2,3
+ORD-1158,2022-01-08,West,Office Supplies,Home Office,First Class,1019.9,-114.38,0.3,7
+ORD-1159,2024-04-05,South,Technology,Corporate,Standard Class,740.63,171.0,0.3,1
+ORD-1160,2024-06-01,Central,Technology,Corporate,Standard Class,660.47,57.26,0.3,7
+ORD-1161,2022-11-29,East,Furniture,Consumer,Standard Class,385.15,83.2,0.3,6
+ORD-1162,2023-03-23,Central,Technology,Corporate,Standard Class,1198.3,-2.54,0.0,5
+ORD-1163,2022-03-20,Central,Furniture,Home Office,First Class,1045.44,68.27,0.0,4
+ORD-1164,2024-04-14,West,Office Supplies,Consumer,First Class,338.0,-42.85,0.0,4
+ORD-1165,2022-03-19,South,Office Supplies,Home Office,First Class,395.43,12.64,0.3,10
+ORD-1166,2023-10-13,West,Furniture,Consumer,Second Class,1973.74,458.15,0.2,6
+ORD-1167,2023-03-29,East,Furniture,Corporate,Second Class,1281.2,122.62,0.2,6
+ORD-1168,2022-02-08,South,Furniture,Home Office,First Class,160.94,-26.01,0.2,2
+ORD-1169,2024-03-21,West,Furniture,Home Office,Second Class,1490.9,37.07,0.0,10
+ORD-1170,2023-05-29,East,Office Supplies,Home Office,Standard Class,344.18,8.69,0.0,6
+ORD-1171,2022-02-10,West,Furniture,Corporate,Second Class,533.1,157.53,0.3,9
+ORD-1172,2023-02-01,Central,Technology,Corporate,Standard Class,847.1,118.13,0.2,1
+ORD-1173,2023-07-26,West,Furniture,Consumer,First Class,1372.84,-101.59,0.2,10
+ORD-1174,2023-11-11,West,Office Supplies,Home Office,Standard Class,325.79,-14.62,0.2,7
+ORD-1175,2022-11-14,East,Office Supplies,Home Office,Second Class,1139.9,235.49,0.2,9
+ORD-1176,2023-06-05,Central,Furniture,Consumer,Standard Class,755.56,-34.43,0.2,4
+ORD-1177,2022-05-21,East,Office Supplies,Corporate,First Class,352.14,78.25,0.2,2
+ORD-1178,2022-05-15,West,Office Supplies,Corporate,Standard Class,1214.63,-144.39,0.1,10
+ORD-1179,2023-02-25,Central,Office Supplies,Corporate,Standard Class,760.38,216.55,0.1,10
+ORD-1180,2023-07-01,Central,Office Supplies,Home Office,Second Class,516.38,130.12,0.3,4
+ORD-1181,2023-04-18,West,Technology,Home Office,Standard Class,1550.41,79.77,0.3,7
+ORD-1182,2024-06-12,East,Office Supplies,Home Office,Standard Class,537.51,127.42,0.3,9
+ORD-1183,2022-10-19,West,Furniture,Consumer,Standard Class,213.56,-13.58,0.1,9
+ORD-1184,2024-04-16,East,Furniture,Home Office,Second Class,929.7,246.59,0.2,7
+ORD-1185,2022-08-30,Central,Technology,Home Office,First Class,803.02,-10.07,0.0,1
+ORD-1186,2022-12-10,West,Office Supplies,Corporate,Second Class,1593.19,-288.13,0.1,8
+ORD-1187,2023-09-23,West,Office Supplies,Home Office,First Class,60.24,-11.48,0.0,4
+ORD-1188,2023-06-25,East,Technology,Corporate,First Class,875.35,-71.06,0.2,2
+ORD-1189,2024-03-23,East,Office Supplies,Home Office,First Class,1264.48,-182.81,0.0,8
+ORD-1190,2022-09-05,Central,Technology,Home Office,Second Class,1451.16,21.22,0.2,10
+ORD-1191,2022-07-11,East,Office Supplies,Home Office,First Class,1345.52,83.08,0.0,6
+ORD-1192,2024-03-16,East,Office Supplies,Corporate,Second Class,1977.25,-9.44,0.0,8
+ORD-1193,2022-09-17,West,Office Supplies,Home Office,First Class,1507.27,292.8,0.2,6
+ORD-1194,2022-04-17,Central,Office Supplies,Consumer,First Class,1554.43,-207.2,0.2,6
+ORD-1195,2023-04-21,East,Office Supplies,Corporate,Standard Class,1962.6,227.4,0.3,3
+ORD-1196,2022-10-28,Central,Office Supplies,Corporate,First Class,443.1,107.63,0.1,6
+ORD-1197,2023-04-30,Central,Furniture,Consumer,Second Class,543.96,-30.98,0.1,1
+ORD-1198,2023-03-24,Central,Technology,Corporate,First Class,1784.5,441.34,0.3,7
+ORD-1199,2023-05-25,East,Furniture,Home Office,Standard Class,766.33,153.71,0.2,7
+ORD-1200,2023-07-13,Central,Furniture,Home Office,First Class,622.84,-99.63,0.0,5
+ORD-1201,2023-03-13,Central,Office Supplies,Corporate,Second Class,374.96,-9.08,0.3,1
+ORD-1202,2023-10-17,Central,Office Supplies,Home Office,First Class,1961.05,-318.63,0.0,7
+ORD-1203,2022-06-13,East,Technology,Consumer,Standard Class,1907.94,428.02,0.1,8
+ORD-1204,2024-03-08,East,Office Supplies,Consumer,First Class,1308.07,-11.21,0.2,10
+ORD-1205,2023-04-06,West,Office Supplies,Corporate,Second Class,1900.21,41.75,0.2,2
+ORD-1206,2022-11-18,West,Furniture,Home Office,Second Class,1316.64,369.0,0.1,1
+ORD-1207,2023-07-30,Central,Office Supplies,Corporate,Standard Class,279.63,42.51,0.2,4
+ORD-1208,2022-05-06,East,Office Supplies,Corporate,First Class,314.67,8.19,0.0,8
+ORD-1209,2022-12-22,West,Furniture,Home Office,Standard Class,1433.6,352.19,0.2,3
+ORD-1210,2022-05-05,East,Furniture,Home Office,First Class,1971.01,-160.9,0.1,8
+ORD-1211,2023-01-13,East,Furniture,Corporate,First Class,961.44,101.89,0.1,2
+ORD-1212,2024-01-07,East,Technology,Corporate,First Class,983.4,181.52,0.3,10
+ORD-1213,2022-03-17,West,Technology,Corporate,First Class,927.45,-125.98,0.2,9
+ORD-1214,2024-06-08,West,Technology,Corporate,First Class,158.06,9.33,0.0,5
+ORD-1215,2022-08-19,West,Office Supplies,Home Office,Second Class,724.75,161.6,0.2,5
+ORD-1216,2022-05-09,West,Technology,Home Office,First Class,1268.79,65.07,0.0,3
+ORD-1217,2024-01-08,East,Technology,Consumer,Standard Class,1808.9,400.25,0.2,10
+ORD-1218,2023-10-19,South,Office Supplies,Home Office,Standard Class,1553.49,195.06,0.2,10
+ORD-1219,2023-05-25,South,Technology,Home Office,Second Class,1783.54,215.73,0.2,5
+ORD-1220,2022-11-01,South,Furniture,Consumer,Second Class,934.41,-113.03,0.0,7
+ORD-1221,2023-09-14,South,Technology,Corporate,First Class,330.15,55.17,0.2,6
+ORD-1222,2023-07-30,South,Technology,Consumer,Standard Class,257.06,8.54,0.1,5
+ORD-1223,2022-02-21,West,Technology,Corporate,First Class,615.91,142.94,0.3,7
+ORD-1224,2024-01-09,South,Furniture,Corporate,Second Class,659.79,32.42,0.1,9
+ORD-1225,2022-01-24,West,Office Supplies,Corporate,Standard Class,225.6,11.89,0.3,4
+ORD-1226,2022-02-21,East,Furniture,Consumer,Second Class,598.64,-34.2,0.3,1
+ORD-1227,2024-01-15,East,Office Supplies,Home Office,Standard Class,763.27,-13.0,0.3,7
+ORD-1228,2023-01-07,Central,Office Supplies,Home Office,First Class,1128.78,-7.7,0.0,8
+ORD-1229,2022-05-02,Central,Technology,Consumer,First Class,300.89,-0.92,0.0,6
+ORD-1230,2023-06-06,Central,Furniture,Home Office,Second Class,832.7,-147.68,0.0,3
+ORD-1231,2022-06-02,Central,Technology,Corporate,First Class,1232.21,-44.38,0.1,10
+ORD-1232,2024-01-28,South,Office Supplies,Home Office,Second Class,1693.07,90.85,0.2,9
+ORD-1233,2023-05-02,South,Office Supplies,Corporate,First Class,1640.71,-56.41,0.2,2
+ORD-1234,2024-06-12,West,Office Supplies,Consumer,First Class,1391.69,137.02,0.0,5
+ORD-1235,2023-05-07,East,Office Supplies,Home Office,Standard Class,382.5,-48.24,0.3,4
+ORD-1236,2022-07-15,West,Furniture,Home Office,First Class,86.93,0.82,0.2,7
+ORD-1237,2023-04-28,West,Office Supplies,Corporate,First Class,1751.99,267.86,0.0,9
+ORD-1238,2023-05-05,Central,Office Supplies,Corporate,First Class,1074.68,299.13,0.2,8
+ORD-1239,2024-03-01,West,Furniture,Home Office,Second Class,1741.93,182.97,0.2,4
+ORD-1240,2022-08-19,South,Furniture,Corporate,Second Class,1885.9,350.0,0.2,4
+ORD-1241,2023-07-28,South,Furniture,Corporate,Standard Class,1870.72,-104.96,0.2,10
+ORD-1242,2022-10-25,Central,Office Supplies,Corporate,Standard Class,132.03,-3.54,0.0,8
+ORD-1243,2022-07-26,West,Technology,Home Office,First Class,1664.51,443.61,0.2,5
+ORD-1244,2023-08-24,West,Office Supplies,Consumer,Standard Class,516.6,69.7,0.0,9
+ORD-1245,2022-04-13,East,Office Supplies,Consumer,Second Class,855.94,-128.16,0.3,3
+ORD-1246,2023-10-31,Central,Furniture,Corporate,First Class,1873.31,72.54,0.3,4
+ORD-1247,2022-03-02,East,Technology,Corporate,Standard Class,1820.48,229.65,0.0,4
+ORD-1248,2022-02-07,Central,Technology,Consumer,Second Class,1994.49,386.89,0.3,3
+ORD-1249,2023-08-05,South,Technology,Home Office,Second Class,1225.43,-70.73,0.2,9
+ORD-1250,2022-10-07,Central,Office Supplies,Consumer,Standard Class,425.98,-14.76,0.0,8
+ORD-1251,2024-01-25,West,Office Supplies,Home Office,Second Class,707.37,59.34,0.2,4
+ORD-1252,2024-04-26,West,Technology,Corporate,Second Class,884.02,-138.47,0.2,2
+ORD-1253,2022-09-12,Central,Furniture,Home Office,First Class,63.32,-5.21,0.3,5
+ORD-1254,2023-08-10,East,Furniture,Corporate,Standard Class,72.3,10.58,0.2,1
+ORD-1255,2023-02-20,Central,Office Supplies,Consumer,Standard Class,1387.84,201.44,0.2,5
+ORD-1256,2022-05-17,Central,Furniture,Home Office,First Class,982.45,170.82,0.3,10
+ORD-1257,2023-04-28,East,Office Supplies,Corporate,First Class,1526.83,276.25,0.1,10
+ORD-1258,2023-12-22,West,Office Supplies,Home Office,Standard Class,755.48,-127.77,0.0,9
+ORD-1259,2022-06-18,South,Technology,Home Office,Second Class,689.83,-97.87,0.3,4
+ORD-1260,2024-04-08,East,Office Supplies,Corporate,First Class,158.49,8.97,0.1,8
+ORD-1261,2024-04-06,West,Office Supplies,Consumer,Standard Class,650.93,-1.32,0.0,1
+ORD-1262,2023-03-10,East,Furniture,Consumer,Second Class,721.83,50.95,0.0,1
+ORD-1263,2023-02-23,Central,Furniture,Corporate,Second Class,400.96,73.34,0.1,7
+ORD-1264,2023-01-20,East,Technology,Home Office,Second Class,206.49,26.18,0.1,6
+ORD-1265,2023-06-26,Central,Furniture,Home Office,First Class,298.33,64.86,0.1,1
+ORD-1266,2023-07-12,South,Furniture,Consumer,Second Class,877.05,185.65,0.3,4
+ORD-1267,2022-07-13,East,Technology,Consumer,Standard Class,1877.95,-345.34,0.0,7
+ORD-1268,2022-04-14,West,Office Supplies,Consumer,Second Class,1208.19,119.48,0.3,1
+ORD-1269,2023-03-26,West,Office Supplies,Corporate,Standard Class,506.96,89.83,0.1,1
+ORD-1270,2024-04-15,West,Furniture,Consumer,First Class,1836.97,163.01,0.2,6
+ORD-1271,2023-06-18,West,Office Supplies,Home Office,Second Class,481.03,-30.03,0.2,9
+ORD-1272,2023-07-24,Central,Office Supplies,Corporate,Second Class,1016.46,275.25,0.2,7
+ORD-1273,2022-06-02,West,Technology,Corporate,First Class,634.78,112.49,0.1,8
+ORD-1274,2022-05-28,West,Furniture,Consumer,Second Class,1621.26,131.63,0.0,7
+ORD-1275,2022-07-28,East,Office Supplies,Home Office,Standard Class,694.01,181.22,0.0,6
+ORD-1276,2022-02-22,West,Furniture,Consumer,Second Class,573.5,135.81,0.0,4
+ORD-1277,2022-11-07,East,Office Supplies,Corporate,Standard Class,1916.19,-180.31,0.0,4
+ORD-1278,2023-12-14,Central,Furniture,Corporate,Second Class,1228.58,-2.07,0.1,4
+ORD-1279,2023-07-01,South,Furniture,Consumer,First Class,1315.01,-91.02,0.2,9
+ORD-1280,2023-04-26,Central,Furniture,Consumer,First Class,1535.18,394.79,0.2,6
+ORD-1281,2024-06-03,South,Furniture,Consumer,Standard Class,481.48,-92.39,0.1,9
+ORD-1282,2022-12-04,Central,Furniture,Home Office,First Class,498.54,24.75,0.1,6
+ORD-1283,2024-01-28,West,Technology,Home Office,First Class,1006.66,167.49,0.1,6
+ORD-1284,2023-05-16,East,Technology,Corporate,Standard Class,408.89,25.34,0.0,2
+ORD-1285,2024-05-12,West,Office Supplies,Corporate,Second Class,1279.87,196.57,0.0,1
+ORD-1286,2022-03-03,East,Office Supplies,Home Office,Second Class,1254.78,162.67,0.3,1
+ORD-1287,2022-01-13,East,Office Supplies,Home Office,First Class,82.62,5.61,0.2,5
+ORD-1288,2023-03-17,West,Technology,Consumer,First Class,1622.03,-237.61,0.1,2
+ORD-1289,2023-06-24,East,Furniture,Corporate,Second Class,542.22,-35.97,0.2,7
+ORD-1290,2023-08-02,East,Technology,Corporate,Second Class,524.26,-26.22,0.1,2
+ORD-1291,2023-01-22,East,Furniture,Corporate,First Class,1127.77,133.5,0.0,3
+ORD-1292,2024-03-14,West,Technology,Home Office,First Class,695.98,172.18,0.0,1
+ORD-1293,2023-05-02,East,Technology,Corporate,Standard Class,578.64,82.29,0.0,5
+ORD-1294,2022-08-01,West,Office Supplies,Consumer,First Class,1194.72,315.93,0.3,5
+ORD-1295,2024-05-04,East,Office Supplies,Home Office,Second Class,1706.41,-13.78,0.2,3
+ORD-1296,2022-02-24,South,Furniture,Consumer,First Class,240.49,52.75,0.1,6
+ORD-1297,2022-10-07,South,Furniture,Consumer,First Class,1577.92,71.48,0.3,6
+ORD-1298,2023-08-23,West,Office Supplies,Consumer,Standard Class,1338.31,249.04,0.0,5
+ORD-1299,2022-10-02,Central,Technology,Consumer,Standard Class,350.73,59.56,0.1,6
